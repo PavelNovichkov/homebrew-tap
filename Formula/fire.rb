@@ -1,8 +1,8 @@
 class Fire < Formula
   desc "Feynman Integral REduction by integration-by-parts identities"
   homepage "https://gitlab.srcc.msu.ru/feynmanintegrals/fire"
-  url "https://gitlab.srcc.msu.ru/feynmanintegrals/fire/-/archive/7.1/fire-7.1.tar.gz"
-  sha256 "7c16e78254212bcf9d97db42e690291b4344b796e9132dd08204bca43efaad1f"
+  url "https://gitlab.srcc.msu.ru/feynmanintegrals/fire/-/archive/7.2.0/fire-7.2.0.tar.gz"
+  sha256 "949bda4ab6ef474e30b7e6a31d17b570fff704ef1b2ee3a35c2db9bb8069428a"
   license "GPL-3.0-or-later"
 
   livecheck do
