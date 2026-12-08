@@ -8,9 +8,9 @@ class GitCredentialGopass < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/pavelnovichkov/tap"
-    manifest_sha256 "cf2984908c5e2552ad58a7e9769a2a42aa102c36623a5bfc6847002c3ea30914"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "2798ae0a83d0577b13a460b2b4e5638c037842ce1e7ebb4342864b1edb5c356f"
-    sha256 cellar: :any,                 x86_64_linux: "5f6371516b614ccebce615e53d461dd358275f611c3c3b42947ef02dfd692466"
+    manifest_sha256 "344841d4b29ddb5c50228a028af9cfbb7ed5288d38915308bb80de7bf93b8a8c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "af1cf8fb5c22039b48ae1271ea20b58e350a2e8bbfef9cae37d22cd7f972ce87"
+    sha256 cellar: :any,                 x86_64_linux: "4d777da7b05767d8d5b05358974069c99e3f5d5f6742f582d6f6617843021844"
   end
 
   depends_on "go" => :build
