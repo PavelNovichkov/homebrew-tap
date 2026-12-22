@@ -1,8 +1,8 @@
 class GitCredentialGopass < Formula
   desc "Git credential helper that stores credentials in gopass"
   homepage "https://github.com/gopasspw/git-credential-gopass"
-  url "https://github.com/gopasspw/git-credential-gopass/archive/refs/tags/v1.18.0.tar.gz"
-  sha256 "38baee3265bda2eb8416d663419fcf770942b11a2a8f3a518e46dd718c289910"
+  url "https://github.com/gopasspw/git-credential-gopass/archive/refs/tags/v1.18.2.tar.gz"
+  sha256 "03d7e0d294be9ac48d5ba2e90256a53953d49da3458d7cc3648875c36625d930"
   license "MIT"
   head "https://github.com/gopasspw/git-credential-gopass.git", branch: "master"
 
